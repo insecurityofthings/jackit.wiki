@@ -145,4 +145,4 @@ If you experience issues, remember the following:
 
 ## Keyboard Layout
 
-Some users have reported that special characters do not work correctly. This is likely caused by not using a standard US keyboard layout. We are aware of the issue and will be working to add a `--layout` option.
+Some users have reported that special characters do not work correctly. This is likely caused by not using a standard US keyboard layout. We have now added a `--layout` option with support for several different keyboards. This option is in beta, so let us now if there are any issues.
